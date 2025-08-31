@@ -21,14 +21,14 @@ const Hero = () => {
       <div className="container mx-auto px-6 text-center text-white relative z-10">
         <div className="max-w-4xl mx-auto fade-in">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            Hi, I'm <span className="bg-clip-text text-transparent bg-gradient-to-r from-white to-purple-200">Rabia</span> 👋
+            Hi, I'm <span className="bg-clip-text text-transparent bg-gradient-to-r from-white to-cyan-200">Rabia</span>
           </h1>
           
-          <p className="text-xl md:text-2xl mb-8 text-purple-100 font-medium">
+          <p className="text-xl md:text-2xl mb-8 text-cyan-100 font-medium">
             Web Developer • AI Enthusiast • Problem Solver
           </p>
           
-          <p className="text-lg md:text-xl mb-12 text-purple-50 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl mb-12 text-cyan-50 max-w-2xl mx-auto leading-relaxed">
             I build modern web and mobile apps, and I'm passionate about creating intelligent systems that make life easier.
           </p>
           
@@ -54,13 +54,13 @@ const Hero = () => {
           </div>
           
           <div className="flex justify-center space-x-6">
-            <a href="#" className="text-white hover:text-purple-200 transition-colors">
+            <a href="#" className="text-white hover:text-cyan-200 transition-colors">
               <Github className="h-8 w-8" />
             </a>
-            <a href="#" className="text-white hover:text-purple-200 transition-colors">
+            <a href="#" className="text-white hover:text-cyan-200 transition-colors">
               <Linkedin className="h-8 w-8" />
             </a>
-            <a href="#" className="text-white hover:text-purple-200 transition-colors">
+            <a href="#" className="text-white hover:text-cyan-200 transition-colors">
               <Mail className="h-8 w-8" />
             </a>
           </div>
