@@ -37,15 +37,15 @@ const About = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="slide-up">
               <p className="text-lg leading-relaxed mb-6 text-muted-foreground">
-                I'm a BSIT student with a growing expertise in <strong className="text-primary">Web Development, Artificial Intelligence, and Mobile Applications</strong>. My journey started with frontend design and database systems, and over time, I explored MERN stack development, Ruby on Rails, AI-powered apps, and mobile projects in Java and Kotlin.
+                I'm a freelance <strong className="text-primary">Web Developer and AI Enthusiast</strong> with experience in building modern websites, mobile apps, and intelligent systems. Over the years, I've worked on projects ranging from frontend designs and database systems to full-stack web apps, AI-powered solutions, and mobile development.
               </p>
               
               <p className="text-lg leading-relaxed mb-6 text-muted-foreground">
-                Currently, I'm working on an <strong className="text-primary">AI-Powered Virtual Fashion Stylist</strong>, a project that brings together my skills in AI, Rails, and web development.
+                I specialize in creating clean, responsive, and user-friendly websites using technologies like <strong className="text-primary">React.js, Ruby on Rails, and Bootstrap</strong>, and I also develop mobile apps in Java and Kotlin. Alongside web and mobile, I enjoy working with Python, AI, and data projects to deliver smart, practical solutions.
               </p>
               
               <p className="text-lg leading-relaxed text-muted-foreground">
-                My vision is simple: <em className="text-primary font-semibold">to build intelligent, user-friendly digital solutions that solve real-life problems.</em>
+                My goal as a freelancer is simple: <em className="text-primary font-semibold">help clients bring their ideas to life by delivering high-quality, reliable, and scalable digital products — on time and with care.</em>
               </p>
             </div>
             
